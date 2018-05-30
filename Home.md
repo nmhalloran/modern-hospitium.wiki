@@ -9,3 +9,5 @@ Search for safe accommodations in an everchanging world. Invoke the divine right
 [Routes](https://github.com/nmhalloran/modern-hospitium/wiki/Routes)
 
 [Sample State](https://github.com/nmhalloran/modern-hospitium/wiki/Sample-State)
+
+[Wireframes](https://github.com/nmhalloran/modern-hospitium/wiki/Wireframes)
