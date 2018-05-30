@@ -1,8 +1,12 @@
 routes: 
 
-users
-session
-location 
-reviews
+users,
+
+session,
+
+location,
+ 
+reviews,
+
 bookings
 
