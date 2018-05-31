@@ -26,15 +26,15 @@ Location SCHEMA:
   | latitude | float | null: false |
   | longitude | float | null: false |
   | user_id | integer | null: false |
+  | event_id | integer | nothing |
+  | destination_id | integer | nothing |
 
+Associations: 
+has_many: upcoming_travelers;
+has_many: hosts;
+has_many: events;
+has_many: local_destinations;
 
-+  name: 
-+  latitude/longitude: 
-+  has_many: local_hosts;
-+  has_many: upcoming_travelers;
-+  has_many: events;
-+  has_many: destinations;
-+
 +Events: 
 +  name: 
 +  type: 
