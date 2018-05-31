@@ -1,5 +1,7 @@
-User: 
-  name: 
+  | USER | 
+  | name | type | details |
+  | --- | --- | --- |
+ 
   hobbies: 
   
   has_many: received_reviews; 
