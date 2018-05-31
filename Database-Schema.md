@@ -8,7 +8,7 @@
   | hobbies | string | allow_nil: true |
 
 Association: <br/> 
- <nbsp/><nbsp/> -belongs_to: home_location;<br/> 
+  -belongs_to: home_location;<br/> 
   -belongs_to: current_location;<br/> 
   -has_many: received_reviews;<br/> 
   -has_many: given_reviews;<br/> 
@@ -35,11 +35,16 @@ Associations: <br/>
   -has_many: events;<br/> 
   -has_many: local_destinations;<br/> 
 
-+Events: 
-+  name: 
-+  type: 
-+  date: 
-+  belongs_to: location; 
-+  has_many: possible_attendees;
-+  has_many: confirmed_attendees;
-+  is_recurrent?: bool;
+Events Schema: 
+
+  | name | type | details |
+  | ---- | ---- | ------- |
+  | name | string | null: false |
+  | date | dateTime | null: false |
+  | type | string | nothing |
+  | recurrent | bool | null: false | 
+  
+Association: 
+-belongs_to: location;
+-has_many: possible_attendees;
+-has_many: confirmed_attendees;
