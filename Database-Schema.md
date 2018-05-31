@@ -7,14 +7,14 @@
   | session_token | string | null :false | 
   | hobbies | string | allow_nil: true |
 
-Association: 
+Association: <br/> 
 belongs_to: home_location;<br/> 
-belongs_to: current_location;
-has_many: received_reviews;
-has_many: given_reviews;
-has_many; upcoming_bookings;
-has_many: traveled_location;
-has_many: possible_events through current_location;
+belongs_to: current_location;<br/> 
+has_many: received_reviews;<br/> 
+has_many: given_reviews;<br/> 
+has_many; upcoming_bookings;<br/> 
+has_many: traveled_location;<br/> 
+has_many: possible_events through current_location;<br/> 
 
 
 
@@ -29,11 +29,11 @@ Location SCHEMA:
   | event_id | integer | nothing |
   | destination_id | integer | nothing |
 
-Associations: 
-has_many: upcoming_travelers;
-has_many: hosts;
-has_many: events;
-has_many: local_destinations;
+Associations: <br/> 
+has_many: upcoming_travelers;<br/> 
+has_many: hosts;<br/> 
+has_many: events;<br/> 
+has_many: local_destinations;<br/> 
 
 +Events: 
 +  name: 
