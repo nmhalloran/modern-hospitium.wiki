@@ -45,6 +45,6 @@ Events Schema:
   | recurrent | bool | null: false | 
   
 Association: 
--belongs_to: location;
--has_many: possible_attendees;
--has_many: confirmed_attendees;
+-belongs_to: location; <br/>
+-has_many: possible_attendees;<br/>
+-has_many: confirmed_attendees;<br/>
