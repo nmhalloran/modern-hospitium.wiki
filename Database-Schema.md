@@ -8,10 +8,10 @@
   | hobbies | string | allow_nil: true |
 
 Association: 
-belongs_to: home_location;
-belongs_to: current_location;
-has_many: received_reviews;
-has_many: given_reviews;
+belongs_to: home_location; \n
+belongs_to: current_location; \n
+has_many: received_reviews; \n
+has_many: given_reviews; \n
 has_many; upcoming_bookings;
 has_many: traveled_location;
 has_many: possible_events through current_location;
