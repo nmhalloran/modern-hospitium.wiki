@@ -8,7 +8,7 @@
   | hobbies | string | allow_nil: true |
 
 Association: <br/> 
-  -belongs_to: home_location;<br/> 
+ {empty} + -belongs_to: home_location;<br/> 
   -belongs_to: current_location;<br/> 
   -has_many: received_reviews;<br/> 
   -has_many: given_reviews;<br/> 
