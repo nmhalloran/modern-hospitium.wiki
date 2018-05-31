@@ -1,6 +1,9 @@
   | name | type | details |
   | ---- | ---- | ------- |
   | name | string | null: false |
+  | hobbies | string | nothing |
+
+
 
 
 +User: 
