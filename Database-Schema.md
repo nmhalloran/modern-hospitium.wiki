@@ -1,7 +1,11 @@
+ USER SCHEMA: 
+
   | name | type | details |
   | ---- | ---- | ------- |
-  | name | string | null: false |
-  | hobbies | string | nothing |
+  | name | string | null: false, unique |
+  | password_digest | string | null: false |
+  | session_token | string | null :false | 
+  | hobbies | string | allow_nil: true |
 
 
 
