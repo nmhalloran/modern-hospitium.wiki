@@ -44,7 +44,21 @@ Events Schema:
   | type | string | nothing |
   | recurrent | bool | null: false | 
   
-Association: 
+Associations: 
 -belongs_to: location; <br/>
 -has_many: possible_attendees;<br/>
 -has_many: confirmed_attendees;<br/>
+
+Reviews Schema: 
+
+  | name | type | details |
+  | ---- | ---- | ------- |
+  | body | string | allow_null: true |
+  | positive | bool | null: false | 
+  | user_id | integer | null: false | 
+  | traveler_id | integer | null: false |
+
+Associations: 
+-belongs_to: user; 
+-belongs_to: traveller;
+-has_one: reply;
