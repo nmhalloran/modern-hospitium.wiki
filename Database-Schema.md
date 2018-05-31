@@ -59,6 +59,6 @@ Reviews Schema:
   | traveler_id | integer | null: false |
 
 Associations: 
--belongs_to: user; 
--belongs_to: traveller;
--has_one: reply;
+-belongs_to: user; <br/>
+-belongs_to: traveller;<br/>
+-has_one: reply; <br/>
