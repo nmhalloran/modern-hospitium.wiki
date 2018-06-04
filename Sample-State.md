@@ -1,5 +1,5 @@
 Upon first logging in. Default state:
-
+```javascript
     entities: {
         users: {
             1: { 
@@ -62,3 +62,4 @@ Upon first logging in. Default state:
            currentUserId: 1 
         }
     }
+```
