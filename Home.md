@@ -2,7 +2,7 @@ Welcome to the modern-hospitium wiki!
 
 Search for safe accommodations in an everchanging world. Invoke the divine right of hospitium, travel around the world, and make new friends!
 
-[Clone MVPs](https://github.com/nmhalloran/modern-hospitium/wiki/Clone-MVPs)
+[Clone MVPs](https://github.com/nmhalloran/modern-hospitium/wiki/MVP-List)
 
 [Database Schema](https://github.com/nmhalloran/modern-hospitium/wiki/Database-Schema)
 
