@@ -8,15 +8,13 @@
   | hobbies | string | allow_nil: true |
 
 Association: <br/> 
-  -belongs_to: home_location;<br/> 
-  -belongs_to: current_location;<br/> 
+  -has_one: home_location; <br/>
+  -has_one: current_location;<br/> 
   -has_many: received_reviews;<br/> 
   -has_many: given_reviews;<br/> 
   -has_many; upcoming_bookings;<br/> 
-  -has_many: traveled_location;<br/> 
+  -has_many: traveled_locations;<br/> 
   -has_many: possible_events through current_location;<br/> 
-
-
 
 Location SCHEMA: 
 
@@ -28,12 +26,13 @@ Location SCHEMA:
   | user_id | integer | null: false |
 
 Associations: <br/> 
+  -belongs_to: host;<br/>
   -has_many: upcoming_travelers;<br/> 
   -has_many: hosts;<br/> 
   -has_many: events;<br/> 
   -has_many: local_destinations;<br/> 
 
-Events Schema: 
+`Events` 
 
   | name | type | details |
   | ---- | ---- | ------- |
@@ -59,5 +58,5 @@ Reviews Schema:
 
 Associations: </br>
 -belongs_to: user; <br/>
--belongs_to: traveller;<br/>
+-belongs_to: traveler;<br/>
 -has_one: reply; <br/>
