@@ -5,6 +5,7 @@
   | column_name | type | details |
   | ---- | ---- | ------- |
   | name | string | null: false, unique, indexed |
+  | img_url | string | null: false |
   | password_digest | string | null: false |
   | session_token | string | null :false | 
   | hobbies | string | allow_nil: true |
@@ -23,6 +24,7 @@ Association: <br/>
   | name | type | details |
   | ---- | ---- | ------- |
   | name | string | null: false |
+  | img_url | string | null: false |
   | latitude | float | null: false |
   | longitude | float | null: false |
   | user_id | integer | null: false, indexed |
@@ -39,6 +41,7 @@ Associations: <br/>
   | name | type | details |
   | ---- | ---- | ------- |
   | name | string | null: false |
+  | img_url | string | null: false |
   | date | dateTime | null: false |
   | type | string | nothing |
   | recurrent | bool | null: false | 
