@@ -1,61 +1,61 @@
 Upon first logging in. Default state:
-
-{
-   user: {name: "Nicholas Halloran", home_location: "San Francisco", has_couch: no}, 
-
-   locations: {seeded location information},
-
-   registered_hosts: registered_hosts
-
-}{
   entities: {
     users: {
       1: {
         id: 1,
         username: "Nicholas Halloran",
-        home_location: "San Francisco", 
+        home_location: "Boston", 
+        current_location: "San Francisco",
         has_couch: no,
-        visited_location: ["Boston", "Bratislava", "Prague", "Paris", "Istanbul"],
-        
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
+        visited_locations: ["San Francisco", "Bratislava", "Prague", "Paris", "Istanbul"],
+        scheduled_trips:[] 
+        reviewIds: [1]
+        }
+      2: {
+        id: 2, 
+        username: "Nate Cunha", 
+        home_location: "Manchester", 
+        current_location: "San Francisco", 
+        has_couch: yes, 
+        visitedLocations: ["Seattle", "Miami", "San Francisco", "Boston"],
+        scheduledTrips: [],
+        reviewIds: [1]
     }
-    : {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        author_id: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        author_id: 25
-      }
-    },
-    likes: {
-      1: {
-        id: 1,
-        chirp_id: 2,
-        user_id: 11
-      },
-      2: {
-        id: 2,
-        chirp_id: 1,
-        user_id: 11
-      }
-    },
-
-  },
-  ui: {
+    reviews: {
+        1: {
+            id: 1, 
+            reviewBody: "Nate is the best!", 
+            positive: YES ,
+            hostID: 2, 
+            visitorID: 1
+        },
+        
+    location: {
+        id: 415, 
+        locatioName: "San Francisco", 
+        eventIds: [3, 4]
+        localPlaces: ["Golden Gate Park", "Marin Headlands", "Presidio"] 
+        hostIds: [2]
+    }
+    events: {
+        2: {
+            id: 3, 
+            eventName: "Hike up Mount Tam", 
+            eventDate: "June 18", 
+            eventTime: "7AM"
+        },
+        3: {
+            id: 4, 
+            eventName: "Picnic in Dolores Park", 
+            EventDate: "July 15", 
+            eventTiem: "11AM"
+        } ,
+    ui: {
     loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
+    },
+    errors: {
+      login: ["Incorrect username/password combination"],
+      signup: ["Username already taken"]
+    },
+    session: { currentUserId: 1 }
 }
