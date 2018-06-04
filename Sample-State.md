@@ -1,4 +1,5 @@
 Upon first logging in. Default state:
+
     entities: {
         users: {
             1: { <br/>
