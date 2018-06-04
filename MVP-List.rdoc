@@ -2,21 +2,21 @@ Modern Hospitium is a website that connects travelers with local hosts. A key el
 
 == 1. New account creation, login, and guest/demo login
 * Front end auth, back end auth will be functional. Splash page will show current user data and location.
-*Estimated completion date: Wednesday.
+* Estimated completion date: Wednesday.
 == 2. Locations
 * Database will be seeded with locations. Locations will have hosts and events. 
-*estimated completion date: Saturday
+* Estimated completion date: Saturday
 == 3. Search capability
 * Site uses GoogleMaps API to allow searching of locations. Locations will have attached IDs, which will link up with hosts and possible events
-*estimated completion date: Monday
+* Estimated completion date: Monday
 == 4. A production README
-*Estimated completion date: Wednesday
+* Estimated completion date: Wednesday
 == 5. Hosting on Heroku
-*estimated completion date: Thursday
+* Estimated completion date: Thursday
 == 6. Booking a room
 * User will be able to click on hosts link, review host page, and request booking. Host will auto accept based on availability. Hosts will be able to toggle availability.
-*estimated completion date: Tuesday
+* Estimated completion date: Tuesday
 == 7. Reviews 
 * Users are able to add reviews of hosts. Host can leave one reply. Review can be marked positive or negative only.
-*estimated completion date: Thursday
+* Estimated completion date: Thursday
 
