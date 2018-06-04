@@ -1,16 +1,16 @@
 Upon first logging in. Default state:
-  entities: {
-    users: {
-      1: { <br/>
-        id: 1,<br/>
-        username: "Nicholas Halloran",<br/>
-        home_location: "Boston", <br/>
-        current_location: "San Francisco",<br/>
-        has_couch: no,<br/>
-        visited_locations: ["San Francisco", "Bratislava", "Prague", "Paris", "Istanbul"],<br/>
-        scheduled_trips:[] <br/>
-        reviewIds: [1]<br/>
-        }
+    entities: {
+        users: {
+            1: { <br/>
+            id: 1,<br/>
+            username: "Nicholas Halloran",<br/>
+            home_location: "Boston", <br/>
+            current_location: "San Francisco",<br/>
+            has_couch: no,<br/>
+            visited_locations: ["San Francisco", "Bratislava", "Prague", "Paris", "Istanbul"],<br/>
+            scheduled_trips:[] <br/>
+            reviewIds: [1]<br/>
+            }
       2: {<br/>
         id: 2, <br/>
         username: "Nate Cunha", <br/>
