@@ -22,6 +22,7 @@ Upon first logging in. Default state:
                 scheduledTrips: [],
                 reviewIds: [1]
             }
+        }
         reviews: {
             1: {
                 id: 1, 
