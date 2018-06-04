@@ -1,4 +1,6 @@
- `User` 
+# SAMPLE SCHEMA
+
+###  `users` 
 
   | column_name | type | details |
   | ---- | ---- | ------- |
@@ -16,7 +18,7 @@ Association: <br/>
   -has_many: traveled_locations;<br/> 
   -has_many: possible_events through current_location;<br/> 
 
-`Location` 
+### `locations` 
 
   | name | type | details |
   | ---- | ---- | ------- |
@@ -32,7 +34,7 @@ Associations: <br/>
   -has_many: events;<br/> 
   -has_many: local_destinations;<br/> 
 
-`Events` 
+### `events` 
 
   | name | type | details |
   | ---- | ---- | ------- |
@@ -47,7 +49,7 @@ Associations:
 -has_many: possible_attendees;<br/>
 -has_many: confirmed_attendees;<br/>
 
-`Reviews` 
+### `reviews` 
 
   | name | type | details |
   | ---- | ---- | ------- |
