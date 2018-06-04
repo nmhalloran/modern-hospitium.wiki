@@ -2,63 +2,63 @@ Upon first logging in. Default state:
 
     entities: {
         users: {
-            1: { <br/>
-            id: 1,<br/>
-            username: "Nicholas Halloran",<br/>
-            home_location: "Boston", <br/>
-            current_location: "San Francisco",<br/>
-            has_couch: no,<br/>
-            visited_locations: ["San Francisco", "Bratislava", "Prague", "Paris", "Istanbul"],<br/>
-            scheduled_trips:[] <br/>
-            reviewIds: [1]<br/>
+            1: { 
+            id: 1,
+            username: "Nicholas Halloran",
+            home_location: "Boston", 
+            current_location: "San Francisco",
+            has_couch: no,
+            visited_locations: ["San Francisco", "Bratislava", "Prague", "Paris", "Istanbul"],
+            scheduled_trips:[] 
+            reviewIds: [1]
             }
-      2: {<br/>
-        id: 2, <br/>
-        username: "Nate Cunha", <br/>
-        home_location: "Manchester", <br/>
-        current_location: "San Francisco", <br/>
-        has_couch: yes, <br/>
-        visitedLocations: ["Seattle", "Miami", "San Francisco", "Boston"],<br/>
-        scheduledTrips: [],<br/>
-        reviewIds: [1]<br/>
+      2: {
+        id: 2, 
+        username: "Nate Cunha", 
+        home_location: "Manchester", 
+        current_location: "San Francisco", 
+        has_couch: yes, 
+        visitedLocations: ["Seattle", "Miami", "San Francisco", "Boston"],
+        scheduledTrips: [],
+        reviewIds: [1]
     }
-    reviews: {<br/>
-        1: {<br/>
-            id: 1, <br/>
-            reviewBody: "Nate is the best!", <br/>
-            positive: YES ,<br/>
-            hostID: 2, <br/>
-            visitorID: 1<br/>
-        },<br/>
-        
-    location: {<br/>
-        id: 415, <br/>
-        locatioName: "San Francisco", <br/>
-        eventIds: [3, 4]<br/>
-        localPlaces: ["Golden Gate Park", "Marin Headlands", "Presidio"] <br/>
-        hostIds: [2]<br/>
-    }
-    events: {<br/>
-        2: {<br/>
-            id: 3, <br/>
-            eventName: "Hike up Mount Tam", <br/>
-            eventDate: "June 18", <br/>
-            eventTime: "7AM"<br/>
+    reviews: {
+        1: {
+            id: 1, 
+            reviewBody: "Nate is the best!", 
+            positive: YES ,
+            hostID: 2, 
+            visitorID: 1
         },
-        3: {<br/>
-            id: 4, <br/>
-            eventName: "Picnic in Dolores Park", <br/>
-            EventDate: "July 15", <br/>
-            eventTiem: "11AM"<br/>
+        
+    location: {
+        id: 415, 
+        locatioName: "San Francisco", 
+        eventIds: [3, 4]
+        localPlaces: ["Golden Gate Park", "Marin Headlands", "Presidio"] 
+        hostIds: [2]
+    }
+    events: {
+        2: {
+            id: 3,
+            eventName: "Hike up Mount Tam", 
+            eventDate: "June 18",
+            eventTime: "7AM"
+        },
+        3: {
+            id: 4, 
+            eventName: "Picnic in Dolores Park",
+            EventDate: "July 15", 
+            eventTiem: "11AM"
         } ,
-    ui: {<br/>
-    loading: true/false<br/>
-    },<br/>
-    errors: {<br/>
-      login: ["Incorrect username/password combination"],<br/>
-      signup: ["Username already taken"]<br/>
+    ui: {
+    loading: true/false
     },
-    session: { <br/>
-       currentUserId: 1 <br/>
-    }<br/>
+    errors: {
+      login: ["Incorrect username/password combination"],
+      signup: ["Username already taken"]
+    },
+    session: { 
+       currentUserId: 1 
+    }
 }
