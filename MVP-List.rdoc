@@ -2,6 +2,12 @@ Modern Hospitium is a website that connects travelers with local hosts. A key el
 
 == 1. New account creation, login, and guest/demo login
 * Front end auth, back end auth will be functional. Splash page will show current user data and location.
+* User can create new user or log in. New users are populated with the following default data from form: 
+    username: string
+    gender: string
+    home_location: string
+    has_couch: yes/no
+    
 * Estimated completion date: Wednesday.
 == 2. Locations
 * Database will be seeded with locations. Locations will have hosts and events. 
