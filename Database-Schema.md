@@ -17,7 +17,7 @@ Association: <br/>
   -has_many: given_reviews;<br/> 
   -has_many; upcoming_bookings;<br/> 
   -has_many: traveled_locations;<br/> 
-  -has_many: possible_events through current_location;<br/> 
+  -has_many: upcoming_events through current_location;<br/> 
 
 ### `locations` 
 
