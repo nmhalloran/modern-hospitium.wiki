@@ -61,4 +61,4 @@ Upon first logging in. Default state:
         session: { 
            currentUserId: 1 
         }
-}
+    }
