@@ -26,8 +26,6 @@ Location SCHEMA:
   | latitude | float | null: false |
   | longitude | float | null: false |
   | user_id | integer | null: false |
-  | event_id | integer | nothing |
-  | destination_id | integer | nothing |
 
 Associations: <br/> 
   -has_many: upcoming_travelers;<br/> 
@@ -43,6 +41,7 @@ Events Schema:
   | date | dateTime | null: false |
   | type | string | nothing |
   | recurrent | bool | null: false | 
+  | location_id | integer | null: false |
   
 Associations: 
 -belongs_to: location; <br/>
