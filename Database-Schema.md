@@ -1,6 +1,6 @@
- USER SCHEMA: 
+ `User` 
 
-  | name | type | details |
+  | column_name | type | details |
   | ---- | ---- | ------- |
   | name | string | null: false, unique |
   | password_digest | string | null: false |
@@ -16,7 +16,7 @@ Association: <br/>
   -has_many: traveled_locations;<br/> 
   -has_many: possible_events through current_location;<br/> 
 
-Location SCHEMA: 
+`Location` 
 
   | name | type | details |
   | ---- | ---- | ------- |
@@ -47,7 +47,7 @@ Associations:
 -has_many: possible_attendees;<br/>
 -has_many: confirmed_attendees;<br/>
 
-Reviews Schema: 
+`Reviews` 
 
   | name | type | details |
   | ---- | ---- | ------- |
@@ -59,4 +59,4 @@ Reviews Schema:
 Associations: </br>
 -belongs_to: user; <br/>
 -belongs_to: traveler;<br/>
--has_one: reply; <br/>
+-has_one: reply, through: traveler; <br/>
