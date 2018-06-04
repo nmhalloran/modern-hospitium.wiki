@@ -5,9 +5,15 @@ Modern Hospitium is a website that connects travelers with local hosts. A key el
 * Estimated completion date: Wednesday.
 == 2. Locations
 * Database will be seeded with locations. Locations will have hosts and events. 
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate this feature
 * Estimated completion date: Saturday
 == 3. Search capability
 * Site uses GoogleMaps API to allow searching of locations. Locations will have attached IDs, which will link up with hosts and possible events
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate this feature
 * Estimated completion date: Monday
 == 4. A production README
 * Estimated completion date: Wednesday
@@ -15,8 +21,14 @@ Modern Hospitium is a website that connects travelers with local hosts. A key el
 * Estimated completion date: Thursday
 == 6. Booking a room
 * User will be able to click on hosts link, review host page, and request booking. Host will auto accept based on availability. Hosts will be able to toggle availability.
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate this feature
 * Estimated completion date: Tuesday
 == 7. Reviews 
 * Users are able to add reviews of hosts. Host can leave one reply. Review can be marked positive or negative only.
+* Adequate styling
+* Smooth, bug-free navigation
+* Seeded with info to demonstrate this feature
 * Estimated completion date: Thursday
 
