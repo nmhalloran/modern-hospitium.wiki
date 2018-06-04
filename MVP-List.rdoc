@@ -1,16 +1,13 @@
 == 1. New account creation, login, and guest/demo login
-    Front end auth, back end auth will be functional. Splash page will show current user data and location.
+* Front end auth, back end auth will be functional. Splash page will show current user data and location.
 == 2. A production README
 == 3. Hosting on Heroku
 == 4. Locations
-    Database will be seeded with locations. Locations will have hosts and events. 
+* Database will be seeded with locations. Locations will have hosts and events. 
 == 5. Search capability
-    Site uses GoogleMaps API to allow searching of locations. Locations will have attached IDs, which will
-    link up with hosts and possible events.
+* Site uses GoogleMaps API to allow searching of locations. Locations will have attached IDs, which will link up * with hosts and possible events.
 == 6. Booking a room
-    User will be able to click on hosts link, review host page, and request booking. Host will auto accept based 
-    on availability. Hosts will be able to toggle availability.
+* User will be able to click on hosts link, review host page, and request booking. Host will auto accept based on availability. Hosts will be able to toggle availability.
 == 7. Reviews 
-    Users are able to add reviews of hosts. Host can leave one reply. Review can be marked positive or negative 
-    only.
+* Users are able to add reviews of hosts. Host can leave one reply. Review can be marked positive or negative only.
 
