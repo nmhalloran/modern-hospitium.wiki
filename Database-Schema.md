@@ -4,7 +4,7 @@
 
   | column_name | type | details |
   | ---- | ---- | ------- |
-  | name | string | null: false, unique |
+  | name | string | null: false, unique, indexed |
   | password_digest | string | null: false |
   | session_token | string | null :false | 
   | hobbies | string | allow_nil: true |
@@ -25,7 +25,7 @@ Association: <br/>
   | name | string | null: false |
   | latitude | float | null: false |
   | longitude | float | null: false |
-  | user_id | integer | null: false |
+  | user_id | integer | null: false, indexed |
 
 Associations: <br/> 
   -belongs_to: host;<br/>
@@ -42,7 +42,7 @@ Associations: <br/>
   | date | dateTime | null: false |
   | type | string | nothing |
   | recurrent | bool | null: false | 
-  | location_id | integer | null: false |
+  | location_id | integer | null: false, foreign key, indexed |
   
 Associations: 
 -belongs_to: location; <br/>
@@ -55,8 +55,8 @@ Associations:
   | ---- | ---- | ------- |
   | body | string | allow_null: true |
   | positive | bool | null: false | 
-  | user_id | integer | null: false | 
-  | traveler_id | integer | null: false |
+  | user_id | integer | null: false, foreign_key, indexed, part of a unique combination with traveler_id | 
+  | traveler_id | integer | null: false, foreign_key, indexed, part of a unique combination with user_id |
 
 Associations: </br>
 -belongs_to: user; <br/>
