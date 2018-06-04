@@ -1,5 +1,3 @@
-= MVP LIST
-
 == 1. New account creation, login, and guest/demo login
     Front end auth, back end auth will be functional. Splash page will show current user data and location.
 == 2. A production README
