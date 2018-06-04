@@ -18,7 +18,7 @@ Upon first logging in. Default state:
                 home_location: "Manchester", 
                 current_location: "San Francisco", 
                 has_couch: yes, 
-                visitedLocations: ["Seattle", "Miami", "San Francisco", "Boston"],
+                visitedLocationIds: [415],
                 scheduledTrips: [],
                 reviewIds: [1]
             }
@@ -32,12 +32,14 @@ Upon first logging in. Default state:
                 visitorID: 1
             },
         
-        location: {
-            id: 415, 
-            locatioName: "San Francisco", 
-            eventIds: [3, 4]
-            localPlaces: ["Golden Gate Park", "Marin Headlands", "Presidio"] 
-            hostIds: [2]
+        locations: {
+            415: {
+                id: 415, 
+                locatioName: "San Francisco", 
+                eventIds: [3, 4]
+                localPlaces: ["Golden Gate Park", "Marin Headlands", "Presidio"] 
+                hostIds: [2]
+            }
         }
         events: {
             2: {
