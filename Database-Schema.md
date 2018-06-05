@@ -46,7 +46,7 @@ Associations: <br/>
   | type | string | nothing |
   | location_id | integer | null: false, foreign key, indexed |
   
-Associations: 
+Associations: <br/>
 -belongs_to: location; <br/>
 -has_many: confirmed_attendees;<br/>
 
