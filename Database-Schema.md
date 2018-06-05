@@ -4,7 +4,7 @@
 
   | column_name | type | details |
   | ---- | ---- | ------- |
-  | name | string | null: false, unique, indexed |
+  | username | string | null: false, unique, indexed |
   | img_url | string | null: false |
   | password_digest | string | null: false |
   | session_token | string | null :false | 
