@@ -9,6 +9,7 @@
   | password_digest | string | null: false |
   | session_token | string | null :false | 
   | hobbies | string | allow_nil: true |
+  | location_id | integer | foreign_key, indexed |
 
 Association: <br/> 
   -has_one: home_location; <br/>
@@ -27,10 +28,9 @@ Association: <br/>
   | img_url | string | null: false |
   | latitude | float | null: false |
   | longitude | float | null: false |
-  | user_id | integer | null: false, indexed |
 
 Associations: <br/> 
-  -belongs_to: host;<br/>
+  -has_many: hosts;<br/>
   -has_many: upcoming_travelers;<br/> 
   -has_many: hosts;<br/> 
   -has_many: events;<br/> 
@@ -44,12 +44,10 @@ Associations: <br/>
   | img_url | string | null: false |
   | date | dateTime | null: false |
   | type | string | nothing |
-  | recurrent | bool | null: false | 
   | location_id | integer | null: false, foreign key, indexed |
   
 Associations: 
 -belongs_to: location; <br/>
--has_many: possible_attendees;<br/>
 -has_many: confirmed_attendees;<br/>
 
 ### `reviews` 
