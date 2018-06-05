@@ -16,6 +16,7 @@ Upon first logging in. Default state:
             2: {
                 id: 2, 
                 username: "Nate Cunha", 
+                imgUrl: <this_great_pic>,
                 homeLocationId: [508], //MANCHESTER, NH, not in sample DATABASE 
                 currentLocationId: [415], 
                 hasCouch: yes, 
