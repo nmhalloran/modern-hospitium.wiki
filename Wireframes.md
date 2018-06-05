@@ -18,7 +18,7 @@
     * Components: 
         * SessionContainer + SessionButtons
 
-![](https://github.com/nmhalloran/modern-hospitium/wiki/Wireframes/_edit)
+![Here's some wireframes](https://github.com/nmhalloran/modern-hospitium/wiki/Wireframes/_edit)
 
 ProfileIndexContainer + ChirpIndex
 Route: /#/users/:userId
