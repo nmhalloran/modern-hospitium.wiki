@@ -5,19 +5,22 @@ Upon first logging in. Default state:
             1: { 
                 id: 1,
                 username: "Nicholas Halloran",
-                home_location: "Boston", 
-                current_location: "San Francisco",
-                has_couch: no,
-                visited_locations: ["San Francisco", "Bratislava", "Prague", "Paris", "Istanbul"],
-                scheduled_trips:[] 
+                passwordDigest: [FILTERED],
+                sessionToken: adlfaskdjfal;skdfj3207rasgka24989fh,
+                imgUrl: <this_great_pic>,
+                homeLocationId: [617], //Boston, not in sample state 
+                currentLocationId: [415],
+                hasCouch: no,
+                visitedLocationIds: [415],
+                scheduledTrips:[] 
                 reviewIds: [1]
             }
             2: {
                 id: 2, 
                 username: "Nate Cunha", 
-                home_location: "Manchester", 
-                current_location: "San Francisco", 
-                has_couch: yes, 
+                homeLocationId: [508], //MANCHESTER, NH, not in sample DATABASE 
+                currentLocationId: [415], 
+                hasCouch: yes, 
                 visitedLocationIds: [415],
                 scheduledTrips: [],
                 reviewIds: [1]
@@ -35,7 +38,7 @@ Upon first logging in. Default state:
         locations: {
             415: {
                 id: 415, 
-                locatioName: "San Francisco", 
+                name: "San Francisco", 
                 eventIds: [3, 4]
                 localPlaces: ["Golden Gate Park", "Marin Headlands", "Presidio"] 
                 hostIds: [2]
@@ -44,15 +47,15 @@ Upon first logging in. Default state:
         events: {
             2: {
                 id: 3,
-                eventName: "Hike up Mount Tam", 
-                eventDate: "June 18",
-                eventTime: "7AM"
+                name: "Hike up Mount Tam", 
+                date: "June 18",
+                time: "7AM"
             },
             3: {
                 id: 4, 
-                eventName: "Picnic in Dolores Park",
-                EventDate: "July 15", 
-                eventTiem: "11AM"
+                name: "Picnic in Dolores Park",
+                date: "July 15", 
+                time: "11AM"
             },
         ui: {
            loading: true/false
