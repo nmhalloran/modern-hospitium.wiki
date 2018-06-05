@@ -38,23 +38,30 @@ Upon first logging in. Default state:
             415: {
                 id: 415, 
                 name: "San Francisco", 
+                imgUrl: <this_great_pic>,
                 eventIds: [3, 4]
                 localPlaces: ["Golden Gate Park", "Marin Headlands", "Presidio"] 
                 hostIds: [2]
             }
         }
         events: {
-            2: {
+            3: {
                 id: 3,
                 name: "Hike up Mount Tam", 
+                imgUrl: <this_great_pic>,
                 date: "June 18",
-                time: "7AM"
+                time: "7AM",
+                locationId: 415, 
+                confirmedAttendeeIds: [1, 2]
             },
-            3: {
+            4: {
                 id: 4, 
                 name: "Picnic in Dolores Park",
+                imgUrl: <this_great_pic>,
                 date: "July 15", 
-                time: "11AM"
+                time: "11AM",
+                locationId: 415,  
+                confirmedAttendeeIds: [1, 2]
             },
         ui: {
            loading: true/false
