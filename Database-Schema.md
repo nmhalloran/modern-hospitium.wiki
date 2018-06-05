@@ -6,6 +6,7 @@
   | ---- | ---- | ------- |
   | username | string | null: false, unique, indexed |
   | img_url | string | null: false |
+  | has_couch | bool | null: false |
   | password_digest | string | null: false |
   | session_token | string | null :false | 
   | hobbies | string | allow_nil: true |
