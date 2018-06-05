@@ -9,7 +9,6 @@
   | has_couch | bool | null: false |
   | password_digest | string | null: false |
   | session_token | string | null :false | 
-  | hobbies | string | allow_nil: true |
   | location_id | integer | foreign_key, indexed |
 
 Association: <br/> 
