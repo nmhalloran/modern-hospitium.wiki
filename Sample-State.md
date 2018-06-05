@@ -5,8 +5,6 @@ Upon first logging in. Default state:
             1: { 
                 id: 1,
                 username: "Nicholas Halloran",
-                passwordDigest: [FILTERED],
-                sessionToken: adlfaskdjfal;skdfj3207rasgka24989fh,
                 imgUrl: <this_great_pic>,
                 homeLocationId: [617], //Boston, not in sample state 
                 currentLocationId: [415],
