@@ -24,10 +24,10 @@
 * `/login`
 * `/signup`
 * `/dashboard` -homepage once logged in
-* `/locations` -Location index page. Shows all possible locations.
+* `/locations` -Location index page. Shows all possible locations. MAY NOT IMPLEMENT.
 * `/locations/:locationId` -location homepage. Shows local hosts, upcoming travelers, and events
 * `/users/:userId` - user profile
-* `/users/:userId/edit` - edit users own profile
+* `/profile_edit` - edit users own profile.
 * `/users/:userId/review/new` -brings user to new review form
 * `/users/hosts/:locationId` -shows all hosts in a given location
 * `/users/travelers/:locationId` - shows all travelers in a given location
