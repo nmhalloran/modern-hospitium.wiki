@@ -43,7 +43,6 @@ Associations: <br/>
   | name | string | null: false |
   | img_url | string | null: false |
   | date | dateTime | null: false |
-  | type | string | nothing |
   | location_id | integer | null: false, foreign key, indexed |
   
 Associations: <br/>
