@@ -2,7 +2,7 @@ Welcome to the modern-hospitium wiki!
 
 Search for safe accommodations in an everchanging world. Invoke the divine right of hospitium, travel around the world, and make new friends!
 
-[Home Page](https://modern-hospitium.herokuapp.com/#/)
+[Home Page](https://new-hospitium.herokuapp.com/#/)
 
 [MVP List](https://github.com/nmhalloran/modern-hospitium/wiki/MVP-List)
 
